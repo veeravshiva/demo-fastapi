@@ -6,7 +6,7 @@ app = FastAPI(title="FastAPI AWS CI/CD")
 def home():
     return {
         "message": "FastAPI running on AWS EKS",
-        "version": "1.0.0"
+        "version": "2.1.0"
     }
 
 @app.get("/health")
