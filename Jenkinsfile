@@ -1,5 +1,9 @@
 pipeline {
-    agent any
+    agent {
+        node {
+            customWorkspace '/var/demo'
+        }
+    }
 
     options {
         disableConcurrentBuilds()
