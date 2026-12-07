@@ -48,7 +48,6 @@ pipeline {
         stage('Run FastAPI') {
             steps {
                 sh '''
-                    JENKINS_NODE_COOKIE=dontKillMe \
                     nohup .venv/bin/python -m uvicorn app.main:app \
                         --host 0.0.0.0 \
                         --port $APP_PORT \
