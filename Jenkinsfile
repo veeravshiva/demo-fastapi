@@ -1,7 +1,8 @@
 pipeline {
     agent {
         node {
-            customWorkspace '/var/demo'
+            label 'built-in'
+            customWorkspace '/var/demo/workspace'
         }
     }
 
